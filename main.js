@@ -1,3 +1,3 @@
-const wrapper = document.querySelector('.wrapper');
+const wrapper = document.querySelector('#wrapper');
 
-wrapper.style.backgroundColor = 'lightblue';
+wrapper.style.backgroundColor = "lightblue";
