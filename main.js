@@ -12,6 +12,8 @@ btn.style.padding = "10px 20px";
 
 btn.style.fontSize = "16px";
 
+btn.style.fontFamily = "poppins";
+
 btn.style.border = "2px solid brown";
 
 btn.style.fontWeight = "600";
