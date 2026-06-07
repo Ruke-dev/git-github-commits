@@ -16,8 +16,6 @@ btn.style.fontFamily = "poppins";
 
 btn.style.border = "2px solid brown";
 
-btn.style.fontWeight = "600";
-
 btn.style.borderRadius = "5px";
 
 btn.style.backgroundColor = "goldenrod";
